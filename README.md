@@ -1,4 +1,4 @@
-# 📦 Disk Monitor (Bash)
+# Disk Monitor (Bash)
 
 ![Bash](https://img.shields.io/badge/language-bash-green)  
 ![Platform](https://img.shields.io/badge/platform-linux-blue)  
@@ -14,7 +14,7 @@ A **lightweight disk usage monitoring tool** written in Bash that:
 
 ---
 
-## 💡 Why This Project?
+## Why This Project?
 
 This project was created to provide a **simple, reliable way to monitor disk usage** without relying on complex monitoring tools.  
 
@@ -28,7 +28,7 @@ Key benefits:
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```text
 User Input (-t threshold, -l logfile)
@@ -51,7 +51,7 @@ User Input (-t threshold, -l logfile)
 
 ---
 
-## 🚀 Features
+## Features
 
 * ✅ Accepts command-line args: `-t` for threshold, `-l` for log file
 * ✅ Input validation for threshold (1–100) and logfile existence
@@ -170,7 +170,7 @@ disk-monitor/
 
 ---
 
-## 📄 License
+## License
 
 MIT License
 
