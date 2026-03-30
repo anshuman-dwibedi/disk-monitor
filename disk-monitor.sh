@@ -17,7 +17,7 @@ trap 'echo "Error on line $LINENO: Command failed -> $BASH_COMMAND"; exit 1' ERR
 
 THRESHOLD=""
 LOGFILE=""
-WEBHOOK_URL="https://discord.com/api/webhooks/1488202337557151806/PWU4uqsCGAsref-y17sdiE2WAREBg6Y7u85jMXH9hT_ERGEFE4tCraDZFCkz6gRP-_BA"
+WEBHOOK_URL="YOUR_DEFAULT_WEBHOOK_URL_GOES_HERE"
 PACKAGE_NAME="jq"
 
 #Load .env if exists
