@@ -112,7 +112,7 @@ Threshold: ${THRESHOLD}%"
 
 
 #STEP 2 - TODO
-#Loop through each entry after Parsing `df -h` command output to get the usage and mount point fields
+#Loop through each entry after Parsing `df -P` command output to get the usage and mount point fields
 #usage will have '%' symbols which needs to be removed for the comparison step.
 #Compare usage output to the THRESHOLD argument:
 #if usage>THRESHOLD : Alert in console, Log into the LOGFILE [Mark Failure], Trigger webhook else just log into LOGFILE
